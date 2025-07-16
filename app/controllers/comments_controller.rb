@@ -5,7 +5,8 @@ class CommentsController < ApplicationController
 
   end
   def edit
-
+    # @comment = Comment.find(params[:id])
+    # @commentable = @comment.commentable
   end
 
   def update
