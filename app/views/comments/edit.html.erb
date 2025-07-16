@@ -1,0 +1,5 @@
+<%= turbo_frame_tag @comment do %>
+  <div class="rounded-lg shadow-2xl px-3 py-3">
+    <%= render "form", comment: @comment %>
+  </div>
+<% end %>

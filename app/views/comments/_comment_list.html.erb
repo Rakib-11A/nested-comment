@@ -1,0 +1,5 @@
+<div>
+  @post.comments.present?
+     @post.comments.each do |comment|
+         <%= render partial: "comments/comment", locals: { comment: comment } %>
+</div>
